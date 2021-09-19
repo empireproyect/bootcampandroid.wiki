@@ -1,2 +1,0 @@
-# Diseño App sportpop
-
